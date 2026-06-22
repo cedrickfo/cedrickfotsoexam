@@ -1,0 +1,179 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #a5e7af;
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#accueil {
+    text-align: center;
+}
+
+#logo {
+    width: 300px;
+    max-width: 80%;
+    display: block;
+    margin: 0 auto 30px;
+    
+}
+
+#jouer {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+#jouer img {
+    width: 180px;
+    max-width: 60%;
+}
+
+#jouer:hover {
+    transform: scale(1.05);
+}
+
+
+#jeu {
+    text-align: center;
+    padding: 20px;
+}
+
+#jeu h1 {
+    margin-bottom: 20px;
+
+     color: #d94f9f;
+}
+
+#plateau {
+    display: grid;
+    grid-template-columns: repeat(6, 80px);
+    gap: 10px;
+    justify-content: center;
+}
+
+.carte {
+    width: 80px;
+    height: 80px;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.carte img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+
+.carte {
+    width: 80px;
+    height: 80px;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.carte:hover {
+    transform: scale(1.08);
+}
+
+.carte:active {
+    transform: scale(0.95);
+}
+
+.carte img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+    animation: retourneCarte 0.3s ease;
+}
+
+@keyframes retourneCarte {
+    from {
+        transform: rotateY(90deg);
+        opacity: 0.5;
+    }
+
+    to {
+        transform: rotateY(0deg);
+        opacity: 1;
+    }
+}
+
+#fin {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 20px;
+}
+
+#fin h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: red;
+}
+
+#fin p {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: rgb(21, 23, 129);
+}
+
+#win {
+    width: 250px;
+    max-width: 80%;
+    display: block;
+    margin-bottom: 30px;
+}
+
+#rejouer {
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 0;
+    transition: transform 0.2s ease;
+
+    font-size: 2rem;
+}
+
+#rejouer img {
+    width: 180px;
+    max-width: 70%;
+    display: block;
+}
+
+#rejouer:hover {
+    transform: scale(1.08);
+}
+
+#rejouer:active {
+    transform: scale(0.95);
+}
+
+#jeu p {
+    color: #9b5de5;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+#coups {
+    color: #d94f9f;
+    font-size: 1.5rem;
+}
